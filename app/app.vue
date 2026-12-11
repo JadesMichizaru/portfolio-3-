@@ -180,7 +180,7 @@ onUnmounted(() => {
         <div class="hero-photo-box" data-aos="zoom-in" data-aos-duration="1050" data-aos-delay="200">
           <div class="photo-tape">OPEN FOR FREELANCE & SAAS</div>
           <img
-            src="https://placehold.co/500x600/111111/b8ff01?text=FOTO+ALIF+DI+SINI"
+            src="assets/images/img-portfolio.png"
             alt="Muhammad Alif Akbar"
             class="brutal-photo"
           />
